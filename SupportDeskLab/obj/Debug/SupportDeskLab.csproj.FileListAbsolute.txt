@@ -1,0 +1,7 @@
+C:\Users\eduar\Source\Repos\SupportDeskLab\SupportDeskLab\obj\Debug\SupportDeskLab.csproj.AssemblyReference.cache
+C:\Users\eduar\Source\Repos\SupportDeskLab\SupportDeskLab\obj\Debug\SupportDeskLab.csproj.CoreCompileInputs.cache
+C:\Users\eduar\Source\Repos\SupportDeskLab\SupportDeskLab\bin\Debug\SupportDeskLab.exe.config
+C:\Users\eduar\Source\Repos\SupportDeskLab\SupportDeskLab\bin\Debug\SupportDeskLab.exe
+C:\Users\eduar\Source\Repos\SupportDeskLab\SupportDeskLab\bin\Debug\SupportDeskLab.pdb
+C:\Users\eduar\Source\Repos\SupportDeskLab\SupportDeskLab\obj\Debug\SupportDeskLab.exe
+C:\Users\eduar\Source\Repos\SupportDeskLab\SupportDeskLab\obj\Debug\SupportDeskLab.pdb
